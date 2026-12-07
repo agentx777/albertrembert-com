@@ -1629,11 +1629,14 @@ export default function App() {
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border text-xs font-semibold tracking-wide mb-5 bg-[#1B365D]/[0.06] border-[#1B365D]/20 text-[#1B365D]">
                 <Award className="w-3.5 h-3.5 text-teal-700" />
                 <span>30+ Years · U.S. Navy Nuclear · Chemical Engineer · Applied AI Operations</span>
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border text-xs font-semibold tracking-wide mb-5 bg-[#1B365D]/[0.06] border-[#1B365D]/20 text-[#1B365D]">
+                <Award className="w-3.5 h-3.5 text-teal-700" />
+                <span>30+ Years of Quality Excellence · U.S. Navy Nuclear · Chemical Engineer</span>
               </div>
 
               <h1 className="text-3xl sm:text-5xl font-bold tracking-tight leading-[1.12] text-[#0F2342]">
-                Architecting <span className="text-teal-700">Zero-Defect</span> Operations, Enterprise PMOs &amp;{' '}
-                <span className="text-[#B87E14]">Human-in-the-Loop AI</span>
+                Protecting the World’s <span className="text-teal-700">Most Beloved Brands</span> Through{' '}
+                <span className="text-[#B87E14]">30+ Years of Quality Excellence</span> &amp; Operational Rigor
               </h1>
 
               <p className="mt-5 text-base sm:text-lg leading-relaxed max-w-3xl text-slate-600">
