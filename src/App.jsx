@@ -2772,7 +2772,7 @@ export default function App() {
                 <span>Phase 2 Live Workbench — Interactive Business Tools</span>
               </div>
               <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-[#0F2342]">
-                Test My Executive Frameworks Live
+                Interactive Business Tools Live Demo
               </h2>
               <p className="mt-2 text-slate-600 leading-relaxed">
                 A static PDF tells you what I built. Use these three interactive simulators to test my actual{' '}
