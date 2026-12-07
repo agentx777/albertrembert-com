@@ -126,12 +126,12 @@ const KPIS = {
 };
 
 const ICONIC_BRANDS = [
-  { name: 'Kraft Foods', sub: 'Singles & Velveeta' },
-  { name: 'Eli Lilly', sub: 'Prozac Process Eng.' },
-  { name: "King's Hawaiian", sub: 'SQF Level 3 & Master Spec' },
-  { name: 'Kerry Foods', sub: '30 Americas Plants' },
-  { name: 'Niagen Bioscience', sub: 'Global CMO & PMO' },
-  { name: 'Copernicus AI', sub: 'Autonomous Ops & HITL' }
+  { name: 'Kraft Foods', sub: 'Singles & Velveeta Launch' },
+  { name: 'Eli Lilly', sub: 'Prozac Process & Quality Eng.' },
+  { name: "King's Hawaiian", sub: 'Flagship Bread · SQF Level 3' },
+  { name: 'Kerry Foods', sub: '30 Americas Plants · 0 Obs.' },
+  { name: 'Niagen Bioscience', sub: 'Global CMO, PMO & ISO 22716' },
+  { name: 'Copernicus AI', sub: 'HITL Quality & Ops Governance' }
 ];
 
 const IMPACT_METRICS = [
